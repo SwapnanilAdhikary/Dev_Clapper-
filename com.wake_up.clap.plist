@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.wake_up.clap</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/Users/swapnaniladhikary/.wake_up/WakeUp.app/Contents/MacOS/run</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/Users/swapnaniladhikary/Library/Logs/wake_up.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/swapnaniladhikary/Library/Logs/wake_up.err</string>
+    <key>ProcessType</key>
+    <string>Background</string>
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+</dict>
+</plist>
